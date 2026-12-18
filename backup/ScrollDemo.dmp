@@ -1,0 +1,31 @@
+"a" = (/turf,/turf/wallcorner,/area/BG)
+"b" = (/turf,/turf/wall,/area/BG)
+"c" = (/turf/wall,/area/BG)
+"d" = (/turf,/turf/wallcorner{tag = "icon-wallcorner2"; icon_state = "wallcorner2"},/area/BG)
+"e" = (/turf,/turf/wall{tag = "icon-wall2"; icon_state = "wall2"},/area/BG)
+"f" = (/turf,/area/BG)
+"g" = (/turf,/turf/wallcorner{tag = "icon-wallcorner4"; icon_state = "wallcorner4"},/area/BG)
+"h" = (/turf,/turf/wallcorner{tag = "icon-wallcorner3"; icon_state = "wallcorner3"},/area/BG)
+
+(1,1,1) = {"
+abcbbbbbbbbbbbbbbbbbbbbbd
+efffffffffffffffffffffffe
+efffffffffffffffffffffffe
+efcfffffffffffffffffffffe
+efffffffffffffffffffffffe
+ebbdffffffffffffffffffffe
+effgdfffffffffffffffffffe
+efffgdffffffffffffffffffe
+effffeffffffffffffffffffe
+effffgbbbbbbbbbdfffffabbe
+effffffffffffffffffffeffe
+effffffffffffffffffffeffe
+effffffffffffffabbbbbhffe
+efffffffffffcffeffffffffe
+effffffffffcfffeffffffffe
+efffffffffabbbbhffffffffe
+efffffffabhfffffffffffffe
+efffffffefffffffffffffffe
+efffffffefffffffffffffffe
+gbbbbbcbbbbbbbbbbbbbbbbbh
+"}
