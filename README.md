@@ -17,7 +17,7 @@ Its Dragon Ball ancestry is still visible in the source: Goku, the dragon balls,
 | **Contents** | 4 source files · 3 maps · 33 icon sheets · 1 sound |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/anime-offensive
+https://atomixentertainment.org/anime-offensive
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
